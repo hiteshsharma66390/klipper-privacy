@@ -12,13 +12,29 @@ stores only that a message arrived (number and text) and never replies.</p>
 <h2>How it is used</h2>
 <p>Messages are used only to carry out the sender's commands (find streams, prepare clips, apply edits,
 publish when explicitly confirmed) and are kept in Klipper's local database on the operator's own computer.
-Publishing to Instagram or YouTube happens only for the connected accounts of the operator, after an explicit
-confirmation.</p>
+Publishing to Instagram, YouTube or TikTok happens only to the operator's own connected accounts, either
+after an explicit confirmation or through the operator's own scheduling rules.</p>
+<h2>YouTube API Services</h2>
+<p>Klipper uses the YouTube API Services to upload videos to the operator's own YouTube channel and to read
+that channel's basic details and its videos' public statistics (views, likes, comments). By connecting a YouTube
+channel you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; Google's handling
+of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>What Klipper stores from YouTube: the OAuth access/refresh tokens (encrypted, on the operator's computer only),
+the channel's id, title, handle, avatar URL and subscriber count, the ids of videos Klipper uploaded, and
+statistics for those videos. Statistics are deleted after 30 days; everything is deleted within 7 days of the
+channel being disconnected in Klipper. YouTube data is not shared with anyone and is not used for advertising.
+Klipper sets no cookies other than its own sign-in cookie, and accesses no data from other YouTube users.</p>
+<p>You can revoke Klipper's access at any time in your Google account's
+<a href="https://myaccount.google.com/permissions">third-party access settings</a>, or by disconnecting the
+channel in Klipper (which deletes the stored tokens immediately).</p>
 <h2>Sharing</h2>
 <p>Data is not sold or shared with third parties. Messages pass through Meta (WhatsApp) under Meta's terms.
 Clip text may be sent to an AI provider (Google Gemini or Anthropic Claude) to write captions or apply edits;
 phone numbers are not sent.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: message @youmissedthis.gg on Instagram.</p>
 <h2>Retention and deletion</h2>
 <p>Chat history is kept until the operator deletes it. To have your messages deleted, send "delete my data"
 to the Klipper WhatsApp number or contact @youmissedthis.gg on Instagram.</p>
+<p><small>Last updated 1 December 2026.</small></p>
 </body></html>
